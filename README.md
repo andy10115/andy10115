@@ -8,10 +8,6 @@
 
 Just a Linux gaming nerd, trying to help other Linux gaming nerds.
 
-# Hey, I'm Andy!
-
-Just a Linux gaming nerd, trying to help other Linux gaming nerds.
-
 ## What I Do
 
 I'm a core contributor to [Bazzite](https://bazzite.gg), a Linux gaming operating system built on [Universal Blue](https://universal-blue.org/).
