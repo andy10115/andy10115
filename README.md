@@ -1,3 +1,6 @@
+[![Bazzite Core Contributor](https://img.shields.io/badge/Bazzite-Core%20Contributor-7454D1?style=for-the-badge)](https://bazzite.gg)
+
+
 <a href="https://bazzite.gg">
   <img align="right" width="100" src="https://raw.githubusercontent.com/ublue-os/bazzite/main/repo_content/logo.png" alt="Bazzite">
 </a>
