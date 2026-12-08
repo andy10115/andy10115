@@ -1,4 +1,4 @@
-[![Bazzite Core Contributor](https://img.shields.io/badge/Bazzite-Core%20Contributor-7454D1?style=for-the-badge)](https://bazzite.gg)
+[![Bazzite Core Contributor](https://img.shields.io/badge/Bazzite-Core%20Contributor-7454D1?style=for-the-badge)](https://docs.bazzite.gg/donations/)
 
 
 <a href="https://bazzite.gg">
