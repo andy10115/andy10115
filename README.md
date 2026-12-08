@@ -29,6 +29,6 @@ I'm passionate about making open-source technology more accessible, bridging the
 
 ## Find Me
 
-- [Bazzite](https://bazzite.gg)
+- [Bazzite](https://docs.bazzite.gg/donations/)
 - [Bazzite Documentation](https://docs.bazzite.gg)
 - [Bazzite on GitHub](https://github.com/ublue-os/bazzite)
