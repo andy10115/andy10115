@@ -2,7 +2,7 @@
 
 
 <a href="https://bazzite.gg">
-  <img align="right" width="100" src="https://raw.githubusercontent.com/ublue-os/bazzite/main/repo_content/logo.png" alt="Bazzite">
+  <img align="right" width="150" src="https://raw.githubusercontent.com/ublue-os/bazzite/main/repo_content/logo.png" alt="Bazzite">
 </a>
 
 # Hey, I'm Andy!
