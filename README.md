@@ -4,8 +4,6 @@
 
 # Hey, I'm Andy!
 
-**Core Contributor @ Bazzite**
-
 Just a Linux gaming nerd, trying to help other Linux gaming nerds.
 
 ## What I Do
